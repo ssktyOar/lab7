@@ -1,0 +1,17 @@
+name: Run flytest on flush
+
+on: [push, pull_request]
+
+jobs:
+
+  test: 
+    runs-on: ubuntu-latest
+    steps:
+
+      - name: Install dependencies
+
+        run: pip install pytest
+        
+      - name: Run Unit Tests with Coverage
+      
+        run: pytest --cov=your_module --cov-fail-under=90
