@@ -13,5 +13,5 @@ jobs:
         run: pip install pytest
         
       - name: Run Unit Tests with Coverage
-      
-        run: pytest --cov=your_module --cov-fail-under=90
+
+        run: pytest --cov=Tests\test_module Tests\test_pytest.py --cov-fail-under=90
